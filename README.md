@@ -51,6 +51,13 @@ Keep the app on loopback for local use. Anyone who can use the interface can run
 
 > Read AGENTS.md. Add a report that groups tasks by status and sums their minutes. Keep the bound area filter and row limit. For Workshop the completed work should total 95 minutes and the open work 25 minutes. Add a test for both values, run `python -m unittest discover -s tests -v` and show the local CSV. Use the SQLite demo and mock all warehouse calls.
 
+## Learn with AI Coffee Shop
+
+- [Connecting to Your Data](https://www.aicoffeeshop.dev/learn#module-07) · Query the local SQLite database from the command line. [Practice exercise](https://github.com/CJIMENZ/ai-coffee-shop-course/blob/main/labs.md#module-07).
+- [Talking to Your Data](https://www.aicoffeeshop.dev/learn#module-08) · Run a report in Streamlit and compare the displayed results with the downloaded CSV. [Practice exercise](https://github.com/CJIMENZ/ai-coffee-shop-course/blob/main/labs.md#module-08).
+
+For coaching or a custom build, [work with CJ](https://cjimenz.github.io/CJIMENZ/work-with-me/?from=profile).
+
 ---
 
-[MIT license](LICENSE) · [More lessons and coaching](https://cjimenz.github.io/CJIMENZ/start/)
+[MIT license](LICENSE) · [Explore more projects](https://cjimenz.github.io/CJIMENZ/start/)
